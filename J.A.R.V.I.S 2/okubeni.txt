@@ -1,0 +1,75 @@
+============================================================
+                 JARVIS 2 - YAPAY ZEKA ASISTANI
+============================================================
+
+Merhaba! JARVIS 2, tamamen kendi bilgisayarinizda (internetsiz/yerel olarak)
+calisan, sizinle sohbet edebilen ve verdiginiz komutlara gore bilgisayardaki
+uygulamalari/siteleri acabilen acik kaynakli bir Turkce yapay zeka asistanidir.
+
+------------------------------------------------------------
+1. GEREKSINIMLER (KURULUM ONCESI)
+------------------------------------------------------------
+Bu programin calismasi icin bilgisayarinizda su iki programin kurulu olmasi gerekir:
+1) Python (3.10 veya uzeri onerilir)
+   - Indirme adresi: https://www.python.org/downloads/
+   - ONEMLI: Kurulum ekraninin en altindaki "Add Python to PATH" kutucugunu
+     mutlaka isaretleyin!
+
+2) Ollama (Yapay zeka modelini bilgisayarinizda calistiran motor)
+   - Indirme adresi: https://ollama.com/download
+   - Kurulum dosyasini (OllamaSetup.exe) calistirip kurulumu tamamlayin.
+
+------------------------------------------------------------
+2. ADIM ADIM KURULUM
+------------------------------------------------------------
+Adim 1: Yapay zeka modelini indirin
+- Bilgisayarinizda Komut Istemi'ni (CMD) veya PowerShell'i acin.
+- Su komutu yazip Enter'a basin ve indirme bitene kadar bekleyin:
+  ollama pull gemma3:1b
+
+Adim 2: Gerekli Python kutuphanesini kurun
+- Ayni pencerede su komutu yazip Enter'a basin:
+  pip install ollama
+
+Adim 3: JARVIS 2'yi calistirin
+- "J.A.R.V.I.S.py" dosyasinin bulundugu klasore gidin.
+- Klasorun ust adres cubuguna "cmd" yazip Enter'a basin.
+- Acilan siyah ekrana su komutu yazin:
+  python J.A.R.V.I.S.py
+
+------------------------------------------------------------
+3. NELER YAPABILIR? (ORNEK KOMUTLAR)
+------------------------------------------------------------
+JARVIS 2 hem normal sohbet sorularinizi yanitlar hem de isteklerinizi anlar:
+
+- Sohbet ve Bilgi:
+  "Merhaba, sen kimsin?"
+  "YouTube nedir kisaca anlatir misin?"
+
+- Dogrudan Uygulama / Site Acma:
+  "YouTube ac"
+  "Paint ac"
+  "Hesap makinesi ac"
+
+- Dolayli Istekler:
+  "Biraz resim cizmem gerek" (Paint'i acar)
+  "Video izlemek istiyorum" (YouTube'u acar)
+
+------------------------------------------------------------
+4. OLASI HATALAR VE COZUMLERI
+------------------------------------------------------------
+- Hata: "ModuleNotFoundError: No module named 'ollama'"
+  Cozum: Komut ekranina "pip install ollama" yazip tekrar deneyin.
+
+- Hata: Baglanti hatasi / Model yanit vermiyor
+  Cozum: Ollama'nin arka planda calistigindan emin olun. Windows baslat
+  menusunden "Ollama" uygulamasini acip sag alt kosede (saatin yaninda)
+  Ollama simgesinin gorundugunu kontrol edin.
+
+- Not: JARVIS 2 hafif ve hizli calismasi icin 1 milyar parametreli (gemma3:1b)
+  kucuk bir model kullanir. Bu nedenle cok belirsiz cumlelerde nadiren yanlis
+  uygulama acabilir; boyle durumlarda komutu daha net yazmaniz yeterlidir.
+
+============================================================
+Acik kaynak olarak paylasilmistir. Iyi kullanimlar!
+============================================================
